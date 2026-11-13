@@ -58,4 +58,4 @@
 
 不设密码的备份含明文密钥。导入前核对摘要与目标设备，按界面确认替换。S3 跨设备同步和完整备份覆盖范围不同，升级或大范围替换前保留独立备份。
 
-协议与开发细节见仓库 [Docs/S3Sync.md](https://github.com/Duke486/AniShelf/blob/main/Docs/S3Sync.md)。
+协议与开发细节见仓库 [Docs/S3Sync.md](https://github.com/Duke486/Taleqube/blob/main/Docs/S3Sync.md)。
